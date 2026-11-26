@@ -410,8 +410,8 @@ section{scroll-margin-top:82px}
 <div aria-label="Visualizações do guia" class="tabs" role="tablist">
 <button aria-controls="tab-guide" aria-selected="true" class="tab-btn active" data-tab="guide" id="tab-guide-btn" role="tab" title="A referência completa, 15 seções">O Guia</button>
 <button aria-controls="tab-calc" aria-selected="false" class="tab-btn" data-tab="calc" id="tab-calc-btn" role="tab" title="Consigo executar este modelo? Calculadora interativa">Calculadora</button>
-<button aria-controls="tab-walkthrough" aria-selected="false" class="tab-btn" data-tab="walkthrough" id="tab-walkthrough-btn" role="tab" title="O processo completo de construção, em detalhes">Guia Rápido</button>
-<button aria-controls="tab-engines" aria-selected="false" class="tab-btn" data-tab="engines" id="tab-engines-btn" role="tab" title="Motores de inferência: guia de decisão">Motores</button>
+<button aria-controls="tab-walkthrough" aria-selected="false" class="tab-btn" data-tab="walkthrough" id="tab-walkthrough-btn" role="tab" title="O processo completo de construçêo, em detalhes">Guia Rápido</button>
+<button aria-controls="tab-engines" aria-selected="false" class="tab-btn" data-tab="engines" id="tab-engines-btn" role="tab" title="Motores de inferência: guia de decisêo">Motores</button>
 </div>
 <a class="archlink" href="architectures.html" title="Architecture blueprints with system diagrams">Arquiteturas ↗</a>
 </div>
@@ -421,21 +421,21 @@ section{scroll-margin-top:82px}
 <div class="shell">
 <nav class="toc" id="toc">
 <div class="brand">// local AI</div>
-<a href="#s0"><span class="num">00</span> A pilha em uma visão geral</a>
+<a href="#s0"><span class="num">00</span> A pilha em uma visêo geral</a>
 <a href="#s1"><span class="num">01</span> Por que usar IA local</a>
 <a href="#s2"><span class="num">02</span> Hardware</a>
-<a href="#s3"><span class="num">03</span> Inferência e disponibilização</a>
+<a href="#s3"><span class="num">03</span> Inferência e disponibilizaçêo</a>
 <a href="#s4"><span class="num">04</span> O panorama dos modelos</a>
 <a href="#sev"><span class="num">★</span> Avalie você mesmo</a>
-<a href="#s5"><span class="num">05</span> Compressão</a>
+<a href="#s5"><span class="num">05</span> Compressêo</a>
 <a href="#s6"><span class="num">06</span> Engenharia de contexto</a>
-<a href="#s7"><span class="num">07</span> Otimização de desempenho</a>
-<a href="#s8"><span class="num">08</span> Agentes de programação</a>
-<a href="#s9"><span class="num">09</span> Enxames e orquestração</a>
+<a href="#s7"><span class="num">07</span> Otimizaçêo de desempenho</a>
+<a href="#s8"><span class="num">08</span> Agentes de programaçêo</a>
+<a href="#s9"><span class="num">09</span> Enxames e orquestraçêo</a>
 <a href="#s10"><span class="num">10</span> Segurança e confiança zero</a>
 <a href="#s11"><span class="num">11</span> Autoaperfeiçoamento</a>
 <a href="#s12"><span class="num">12</span> Casos de uso relacionados</a>
-<a href="#s13"><span class="num">13</span> Produção em escala</a>
+<a href="#s13"><span class="num">13</span> Produçêo em escala</a>
 <a href="#s14"><span class="num">14</span> A economia</a>
 <a href="#s15"><span class="num">15</span> Plano para começar</a>
 <a href="#sgd"><span class="num">★</span> Aprofunde-se: do zero</a>
@@ -448,7 +448,7 @@ section{scroll-margin-top:82px}
 <h1 class="title reveal" style="--d:.06s">O Guia de IA Local<br/><em>Engenharia</em> Guia</h1>
 <p class="dek reveal" style="--d:.12s">Execute IA de nível avançado em um hardware que pertence a você.</p>
 <div class="meta-row reveal" style="--d:.24s">
-<span class="meta-chip"><b>2026</b> edição</span>
+<span class="meta-chip"><b>2026</b> ediçêo</span>
 <span class="meta-chip">Prioridade local</span>
 <span class="meta-chip">4 views</span>
 <span class="meta-chip">15 sections</span>
@@ -469,7 +469,7 @@ section{scroll-margin-top:82px}
 </div>
 <!-- 0 -->
 <section id="s0">
-<div class="sec-head reveal"><div class="sec-num">00</div><div><h2>A pilha completa em uma visão geral</h2><div class="sub">De cima a baixo: do propósito ao silício</div></div></div>
+<div class="sec-head reveal"><div class="sec-num">00</div><div><h2>A pilha completa em uma visêo geral</h2><div class="sub">De cima a baixo: do propósito ao silício</div></div></div>
 <div class="plain reveal"><b>Em linguagem simples</b><p>This is the map of all the pieces and how they stack up. You do not need every layer. Most people use just the bottom few (a machine, an engine, a model) and add the higher ones only when they hit a wall.</p></div>
 <div class="prose reveal">
 <p class="lead">Local AI engineering is more than installing a chat app. There is a full stack underneath, and this guide covers it top to bottom.</p>
@@ -528,7 +528,7 @@ section{scroll-margin-top:82px}
 </section>
 <!-- 3 -->
 <section id="s3">
-<div class="sec-head reveal"><div class="sec-num">03</div><div><h2>Inferência e disponibilização</h2><div class="sub">Dois motores fazem 90% do trabalho</div></div></div>
+<div class="sec-head reveal"><div class="sec-num">03</div><div><h2>Inferência e disponibilizaçêo</h2><div class="sub">Dois motores fazem 90% do trabalho</div></div></div>
 <div class="plain reveal"><b>Em linguagem simples</b><p>An inference engine is the program that actually runs the model: it loads the weights, takes your request, and streams back the answer. The model is the engine block; this is the whole car around it. vLLM is the heavy-duty one built for many users at once. llama.cpp is the go-anywhere one that runs on almost any machine.</p></div>
 <div class="grid g3 reveal">
 <div class="card"><h3>vLLM</h3><p>The production serving engine. OpenAI plus Anthropic and Ollama-compatible routes, continuous batching, chunked prefill, prefix caching. Built from source for day-zero models.</p></div>
@@ -548,16 +548,16 @@ section{scroll-margin-top:82px}
 <div class="prose reveal"><p>When an agent speaks only one dialect, shim it. <strong>Claude Code Router (ccr)</strong> translates Claude Code into OpenAI-compatible backends; fake-ollama covers the Ollama dialect. Serious setups avoid Ollama, preferring vLLM and llama.cpp for control.</p></div> <div class="prose reveal"><p>The split that decides everything is prefill versus decode. <strong>Prefill</strong> reads the prompt and is compute-bound. <strong>Decode</strong> generates one token at a time and is memory-bandwidth-bound. Short prompt with a long answer leans on bandwidth and batching; long prompt with a short answer leans on attention kernels and chunked prefill. Match the engine to that shape, your interconnect, and your quant format.</p></div>
 <div class="tbl-wrap reveal">
 <table>
-<thead><tr><th>Sua situação</th><th>Use</th></tr></thead>
+<thead><tr><th>Sua situaçêo</th><th>Use</th></tr></thead>
 <tbody>
 <tr><td>Notebook, edge ou hardware incomum</td><td><b>llama.cpp</b></td></tr>
 <tr><td>Fluxos centrados no Mac</td><td><b>MLX / MLX-LM</b></td></tr>
 <tr><td>Inferência local em uma única RTX</td><td><b>ExLlamaV2</b></td></tr>
 <tr><td>De 2 a 4 ou mais GPUs NVIDIA/CUDA</td><td><b>ExLlamaV3</b></td></tr>
-<tr><td>Inferência geral em produção</td><td><b>vLLM</b></td></tr>
+<tr><td>Inferência geral em produçêo</td><td><b>vLLM</b></td></tr>
 <tr><td>Contexto longo / MoE / roteamento</td><td><b>SGLang</b></td></tr>
 <tr><td>Máximo desempenho em NVIDIA</td><td><b>TensorRT-LLM</b></td></tr>
-<tr><td>Orquestração de cluster</td><td><b>NVIDIA Dynamo</b></td></tr>
+<tr><td>Orquestraçêo de cluster</td><td><b>NVIDIA Dynamo</b></td></tr>
 </tbody>
 </table>
 </div>
@@ -590,7 +590,7 @@ section{scroll-margin-top:82px}
 </section>
 <!-- 5 -->
 <section id="s5">
-<div class="sec-head reveal"><div class="sec-num">05</div><div><h2>Compressão</h2><div class="sub">Quantização e cache KV</div></div></div>
+<div class="sec-head reveal"><div class="sec-num">05</div><div><h2>Compressêo</h2><div class="sub">Quantizaçêo e cache KV</div></div></div>
 <div class="plain reveal"><b>Em linguagem simples</b><p>Models and their memory are huge, so you shrink them. Quantization stores the numbers with less precision, like saving a photo as a smaller JPEG: slightly less exact, but it fits and still looks fine. The KV cache is the model's short-term memory of the current conversation; compressing it is what lets a giant context fit on a small graphics card.</p></div>
 <div class="prose reveal"><p>This is where local engineering gets hard and most of the wins live. <strong>Weight formats:</strong> GGUF (Q2_K to Q8_0), AWQ 4-bit, FP8, NVFP4 / MXFP4, and BitNet 1.58-bit ternary.</p></div>
 <div class="grid g3 reveal">
@@ -624,7 +624,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 </section>
 <!-- 7 -->
 <section id="s7">
-<div class="sec-head reveal"><div class="sec-num">07</div><div><h2>Otimização de desempenho</h2><div class="sub">Como tornar a inferência realmente rápida</div></div></div>
+<div class="sec-head reveal"><div class="sec-num">07</div><div><h2>Otimizaçêo de desempenho</h2><div class="sub">Como tornar a inferência realmente rápida</div></div></div>
 <div class="plain reveal"><b>Em linguagem simples</b><p>Throughput is how many words per second you get out. The surprise is that the limit is usually how fast the machine can move data around in memory, not how fast it can do math. So the real wins come from smarter shuffling and scheduling, not from a bigger graphics card.</p></div>
 <ul class="clean reveal">
 <li><b>Speculative decoding stacks.</b> DFlash (block-diffusion drafting, ~6x speedup) plus DDTree (single-pass draft tree, tree-attention verification, lossless). Watch mean acceptance length in the logs.</li>
@@ -669,7 +669,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 </section>
 <!-- 9 -->
 <section id="s9">
-<div class="sec-head reveal"><div class="sec-num">09</div><div><h2>Enxames e orquestração</h2><div class="sub">Em escala, o trabalho passa a ser coordenar</div></div></div>
+<div class="sec-head reveal"><div class="sec-num">09</div><div><h2>Enxames e orquestraçêo</h2><div class="sub">Em escala, o trabalho passa a ser coordenar</div></div></div>
 <div class="plain reveal"><b>Em linguagem simples</b><p>A swarm is just many copies of the agent working at the same time, turning one worker into a whole crew. The hard part is no longer the work itself, it is handing out jobs and keeping the workers from stepping on each other.</p></div>
 <div class="prose reveal"><p>At 10,000+ agents and a 35:1 AI-to-human ratio, there is no human UI; the backlog is the HUD.</p></div>
 <ul class="clean reveal">
@@ -716,7 +716,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 </section>
 <!-- 13 -->
 <section id="s13">
-<div class="sec-head reveal"><div class="sec-num">13</div><div><h2>Produção em escala</h2><div class="sub">Hiperescala em casa</div></div></div>
+<div class="sec-head reveal"><div class="sec-num">13</div><div><h2>Produçêo em escala</h2><div class="sub">Hiperescala em casa</div></div></div>
 <div class="grid g3 reveal">
 <div class="card"><h3>k8s + AIBrix</h3><p>The control plane. LLM-aware autoscaling on gpu_cache_usage_perc, distributed KV cache, KubeRay, high-density LoRA.</p></div>
 <div class="card"><h3>HA for a team</h3><p>2x Ubuntu + MicroK8s, etcd on DRBD, Pacemaker VIP, LINSTOR, MetalLB, ArgoCD canary. Failover under 60s, serving Qwen3-Coder-30B at ~90 tok/s.</p></div>
@@ -756,7 +756,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 </div>
 </section>
 <section id="sgd">
-<div class="sec-head reveal"><div class="sec-num">★</div><div><h2>Go deeper: build it from first principles</h2><div class="sub">Para quando você quiser entender, não apenas usar</div></div></div>
+<div class="sec-head reveal"><div class="sec-num">★</div><div><h2>Go deeper: build it from first principles</h2><div class="sub">Para quando você quiser entender, nêo apenas usar</div></div></div>
 <div class="plain reveal"><b>Em linguagem simples</b><p>The rest of this guide is about using local AI well. This part is for the curious: actually building the thing, so the rules stop being magic. The goal is to build, fine-tune, and ship a tiny model, not to study theory forever.</p></div>
 <div class="wt-body reveal" style="max-width:72ch"><p>A no-fluff path from "what is a token" to "I trained a mini-GPT," in five phases. Skip what you know, rewatch what loses you.</p></div>
 <div class="steps reveal">
@@ -773,25 +773,25 @@ vllm serve /models/target <span class="k">\</span><br/>
 <dl class="gloss reveal">
 <div class="gterm"><dt>Token</dt><dd>A chunk of text, roughly a word or piece of one. Models read and write in tokens, and you pay by the token.</dd></div>
 <div class="gterm"><dt>Inferência</dt><dd>The model actually running to turn your request into an answer. "Serving" inference means doing this for many requests at once.</dd></div>
-<div class="gterm"><dt>Prefill e geração</dt><dd>Two phases of a request. Prefill is the model reading your prompt; decode is it writing the reply one word at a time.</dd></div>
+<div class="gterm"><dt>Prefill e geraçêo</dt><dd>Two phases of a request. Prefill is the model reading your prompt; decode is it writing the reply one word at a time.</dd></div>
 <div class="gterm"><dt>Janela de contexto</dt><dd>How much text the model can see at once. Like a desk, it stops working well when you pile too much onto it.</dd></div>
 <div class="gterm"><dt>Cache KV</dt><dd>The model's short-term memory of the current conversation. It grows with the context and eats graphics-card memory fast.</dd></div>
 <div class="gterm"><dt>Cache de prefixo</dt><dd>Reusing the work already done on text the model has seen before, so repeated context is almost free. This is where most cloud cost hides.</dd></div>
-<div class="gterm"><dt>Quantização</dt><dd>Storing the model's numbers with less precision to shrink it, like saving a photo as a smaller JPEG. Slightly less exact, but it fits.</dd></div>
+<div class="gterm"><dt>Quantizaçêo</dt><dd>Storing the model's numbers with less precision to shrink it, like saving a photo as a smaller JPEG. Slightly less exact, but it fits.</dd></div>
 <div class="gterm"><dt>GGUF, AWQ, FP8, NVFP4</dt><dd>File formats for those shrunk models. You just need one your engine has been tuned for; they are not interchangeable.</dd></div>
 <div class="gterm"><dt>Mistura de especialistas (MoE)</dt><dd>A huge model that only switches on a small, relevant slice of itself for each word, so it runs fast despite its size.</dd></div>
 <div class="gterm"><dt>Parâmetros ativos versus totais</dt><dd>The model is enormous on paper (total), but only a small part fires per word (active). Active is what decides speed and memory.</dd></div>
-<div class="gterm"><dt>Decodificação especulativa</dt><dd>Guess several words cheaply, then check them all in one pass. When the guesses are right, you get a big speed-up for free.</dd></div>
+<div class="gterm"><dt>Decodificaçêo especulativa</dt><dd>Guess several words cheaply, then check them all in one pass. When the guesses are right, you get a big speed-up for free.</dd></div>
 <div class="gterm"><dt>RAG</dt><dd>The older approach: search for relevant snippets and paste them into the prompt. Good for documents, clumsy for whole codebases.</dd></div>
 <div class="gterm"><dt>RLM (recursive language model)</dt><dd>Instead of reading everything, the model writes a little program to look things up and gets back just the answer. No clogged window.</dd></div>
 <div class="gterm"><dt>vLLM and llama.cpp</dt><dd>The two main programs that run and serve a model. vLLM is heavy-duty for many users; llama.cpp runs almost anywhere.</dd></div>
-<div class="gterm"><dt>Vazão e latência</dt><dd>Throughput is words per second across everyone. Latency is how long before the first word shows up. You tune for one or the other.</dd></div>
-<div class="gterm"><dt>Interconexão</dt><dd>The wiring between graphics cards (NVLink, PCIe, the network). When it is slow, it, not the chips, becomes the real bottleneck.</dd></div>
+<div class="gterm"><dt>Vazêo e latência</dt><dd>Throughput is words per second across everyone. Latency is how long before the first word shows up. You tune for one or the other.</dd></div>
+<div class="gterm"><dt>Interconexêo</dt><dd>The wiring between graphics cards (NVLink, PCIe, the network). When it is slow, it, not the chips, becomes the real bottleneck.</dd></div>
 <div class="gterm"><dt>Sandbox</dt><dd>A sealed, throwaway room where an agent can act without touching your real machine. A bad command rewinds instead of doing harm.</dd></div>
 <div class="gterm"><dt>Local primeiro / híbrido</dt><dd>Run almost everything on your own hardware and send only the rare hard problem to the cloud. Most of the savings, with a safety valve.</dd></div>
 <div class="gterm"><dt>QAT (quantization-aware training)</dt><dd>A model trained to be shrunk, instead of shrunk after the fact. It keeps more quality at small sizes, so QAT versions (like Gemma's) run great on tiny memory. Prefer a QAT build when you see one.</dd></div>
 <div class="gterm"><dt>Harness vs model vs serving</dt><dd>Three different things people mix up. The harness is the app that calls the model (Claude Code, Cowork). Serving is the engine that runs it (vLLM, MLX). The model is just the weights. Most "it's broken" problems are actually the harness.</dd></div>
-<div class="gterm"><dt>Avaliação</dt><dd>A small set of your own real tasks, with the answers you would accept, that you run each model through to pick a winner. The only score that reflects your work, unlike a public leaderboard.</dd></div>
+<div class="gterm"><dt>Avaliaçêo</dt><dd>A small set of your own real tasks, with the answers you would accept, that you run each model through to pick a winner. The only score that reflects your work, unlike a public leaderboard.</dd></div>
 <div class="gterm"><dt>Offload (run bigger than your VRAM)</dt><dd>Keep most of the model in ordinary system RAM and only the active part on the GPU. It lets a small box touch much bigger models. The catch: system RAM is slower, so it becomes the bottleneck. Works especially well for mixture-of-experts (offload the idle experts). Tools: llama.cpp partial offload, KTransformers.</dd></div>
 <div class="gterm"><dt>Private mesh (Tailscale)</dt><dd>A private, encrypted network across all your devices and your phone, so any of them can reach a model running on your home machine from anywhere, without going over the public internet. Turns a pile of computers into one personal AI cloud you own.</dd></div>
 <div class="gterm"><dt>Agentes ambientes</dt><dd>Agents left running 24/7 because local has no per-call bill or rate limit: continuous security scans, anomaly watching, opportunity scraping. The use case cloud cannot match on cost.</dd></div>
@@ -801,11 +801,11 @@ vllm serve /models/target <span class="k">\</span><br/>
 <div class="sec-head reveal"><div class="sec-num">17</div><div><h2>Perguntas frequentes</h2><div class="sub">O que as pessoas realmente perguntam</div></div></div>
 <dl class="gloss reveal">
 <div class="gterm"><dt>Preciso de uma GPU cara?</dt><dd>No. Start on the computer you already have. A model runs on a normal laptop, just slower. You only buy hardware once you have outgrown what you own.</dd></div>
-<div class="gterm"><dt>Um modelo local é tão bom quanto ChatGPT ou Claude?</dt><dd>For most everyday coding and writing, the good open models are close enough. For the very hardest problems the big clouds still lead, which is why "mostly local, cloud for the rare hard one" is the sweet spot.</dd></div>
+<div class="gterm"><dt>Um modelo local é têo bom quanto ChatGPT ou Claude?</dt><dd>For most everyday coding and writing, the good open models are close enough. For the very hardest problems the big clouds still lead, which is why "mostly local, cloud for the rare hard one" is the sweet spot.</dd></div>
 <div class="gterm"><dt>É difícil configurar?</dt><dd>The first model runs in a few minutes with one free program. The advanced parts (serving, scaling, sandboxing) are optional and you add them only when you actually need them.</dd></div>
 <div class="gterm"><dt>É gratuito?</dt><dd>The software and the models are free. You pay in electricity and your own time, plus hardware if you scale up. There is no per-use bill and no surprise invoice.</dd></div>
 <div class="gterm"><dt>É privado e seguro?</dt><dd>Yes, that is the whole point: nothing leaves your machine. If you let an agent run commands, put it in a sandbox first, a sealed room where any mistake can be undone.</dd></div>
-<div class="gterm"><dt>Minha configuração ficará desatualizada?</dt><dd>Model names change constantly, but the method does not. Swapping in a newer model is usually a one-line change, so you keep up without rebuilding anything.</dd></div>
+<div class="gterm"><dt>Minha configuraçêo ficará desatualizada?</dt><dd>Model names change constantly, but the method does not. Swapping in a newer model is usually a one-line change, so you keep up without rebuilding anything.</dd></div>
 <div class="gterm"><dt>Quando devo ir além do notebook?</dt><dd>When more than one person or tool needs the model, or it feels too slow. Then add a dedicated box, and only later a cluster. Grow one step at a time.</dd></div>
 <div class="gterm"><dt>E se eu ainda precisar de um modelo de fronteira às vezes?</dt><dd>Keep a cloud key as a backup and route only the rare hard problem to it. You get local cost and privacy by default, with full power on call.</dd></div>
 </dl>
@@ -821,7 +821,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 <p class="dek reveal">Escolha seu hardware e um modelo. A calculadora informa se ele cabe na memória, qual será a velocidade aproximada e quanto espaço restará. A capacidade determina o que cabe; a largura de banda determina a velocidade.</p>
 <div class="calc reveal">
 <div class="calc-card">
-<h3>Sua configuração</h3>
+<h3>Sua configuraçêo</h3>
 <div class="field"><label for="hwPreset">Hardware <span class="hint">(pick one, or Custom)</span></label>
 <select id="hwPreset"></select></div>
 <div class="field row">
@@ -833,7 +833,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 <select id="modelPreset"></select></div>
 <div class="field row">
 <div style="flex:1"><label for="params">Tamanho (bilhões de parâmetros)</label><input id="params" min="0.1" step="0.1" type="number" value="30"/></div>
-<div style="flex:1"><label for="quant">Quantização</label>
+<div style="flex:1"><label for="quant">Quantizaçêo</label>
 <select id="quant">
 <option value="16">16 bits (completo)</option>
 <option value="8">8 bits</option>
@@ -870,12 +870,12 @@ vllm serve /models/target <span class="k">\</span><br/>
 <div class="shell">
 <nav class="toc" id="toc-w">
 <div class="brand">// the build, end to end</div>
-<a href="#w0"><span class="num">00</span> A decisão inicial</a>
+<a href="#w0"><span class="num">00</span> A decisêo inicial</a>
 <a href="#w1"><span class="num">01</span> Escolhendo o hardware</a>
-<a href="#w2"><span class="num">02</span> Primeira execução, um comando</a>
+<a href="#w2"><span class="num">02</span> Primeira execuçêo, um comando</a>
 <a href="#w3"><span class="num">03</span> Escolhendo modelos em 2026</a>
 <a href="#w4"><span class="num">04</span> Uso avançado do vLLM</a>
-<a href="#w5"><span class="num">05</span> A técnica da compressão</a>
+<a href="#w5"><span class="num">05</span> A técnica da compressêo</a>
 <a href="#w6"><span class="num">06</span> O desafio do contexto</a>
 <a href="#w7"><span class="num">07</span> Conectando seus agentes</a>
 <a href="#w8"><span class="num">08</span> Adotando múltiplos agentes</a>
@@ -887,7 +887,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 </nav>
 <main>
 <header class="wt-hero">
-<div class="kicker reveal">A construção completa, em ordem</div>
+<div class="kicker reveal">A construçêo completa, em ordem</div>
 <h1 class="title reveal" style="font-size:clamp(40px,6vw,72px)">O Passo a Passo</h1>
 <p class="lead reveal">How you actually go from a cloud subscription to a sovereign AI operation on hardware you own. Read top to bottom. Weighted toward the most recent learnings, because this field reinvents itself every few weeks.</p>
 </header>
@@ -944,7 +944,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 </div>
 </section>
 <section class="chapter" id="w5">
-<div class="ch-head reveal"><span class="ch-num">05</span><h2>A técnica da compressão</h2></div>
+<div class="ch-head reveal"><span class="ch-num">05</span><h2>A técnica da compressêo</h2></div>
 <div class="reveal"><span class="ch-tag">Recent: the KV cache</span></div>
 <div class="wt-body reveal">
 <p class="drop">This is where local engineering gets hard and where most of the wins are. Two layers compress: the weights and the KV cache. For weights the formats are GGUF, AWQ, FP8, NVFP4, and at the extreme BitNet 1.58-bit ternary, which gives roughly 10x memory savings and near-FP16 accuracy after a distillation warm-up. APEX is a recent favorite: mixture-of-experts-aware mixed precision on stock llama.cpp that beats Q8 and even F16 on perplexity at half the size by spending bits per expert and per layer.</p>
@@ -1038,7 +1038,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 <nav class="toc" id="toc-e">
 <div class="brand">// the engine follows</div>
 <a href="#e0"><span class="num">00</span> O princípio central</a>
-<a href="#e1"><span class="num">01</span> O guia de decisão</a>
+<a href="#e1"><span class="num">01</span> O guia de decisêo</a>
 <a href="#e2"><span class="num">02</span> O que um motor faz</a>
 <a href="#e3"><span class="num">03</span> Os verdadeiros gargalos</a>
 <a href="#e4"><span class="num">04</span> As quatro famílias</a>
@@ -1079,16 +1079,16 @@ vllm serve /models/target <span class="k">\</span><br/>
 <div class="reveal"><span class="ch-tag">Comece aqui</span></div>
 <div class="tbl-wrap reveal">
 <table>
-<thead><tr><th>Sua situação</th><th>Use</th><th>Família</th></tr></thead>
+<thead><tr><th>Sua situaçêo</th><th>Use</th><th>Família</th></tr></thead>
 <tbody>
 <tr><td>Notebook, edge ou hardware incomum</td><td><b>llama.cpp</b></td><td class="mono-cell">portátil</td></tr>
 <tr><td>Fluxos centrados no Mac</td><td><b>MLX / MLX-LM</b></td><td class="mono-cell">Apple</td></tr>
 <tr><td>Inferência local em uma única RTX</td><td><b>ExLlamaV2</b></td><td class="mono-cell">CUDA doméstico</td></tr>
 <tr><td>De 2 a 4 ou mais GPUs NVIDIA/CUDA</td><td><b>ExLlamaV3</b></td><td class="mono-cell">CUDA doméstico</td></tr>
-<tr><td>Inferência geral em produção</td><td><b>vLLM</b></td><td class="mono-cell">produção</td></tr>
-<tr><td>Contexto longo / MoE / roteamento</td><td><b>SGLang</b></td><td class="mono-cell">produção</td></tr>
-<tr><td>Máximo desempenho em NVIDIA</td><td><b>TensorRT-LLM</b></td><td class="mono-cell">produção</td></tr>
-<tr><td>Orquestração de cluster</td><td><b>NVIDIA Dynamo</b></td><td class="mono-cell">orquestração</td></tr>
+<tr><td>Inferência geral em produçêo</td><td><b>vLLM</b></td><td class="mono-cell">produçêo</td></tr>
+<tr><td>Contexto longo / MoE / roteamento</td><td><b>SGLang</b></td><td class="mono-cell">produçêo</td></tr>
+<tr><td>Máximo desempenho em NVIDIA</td><td><b>TensorRT-LLM</b></td><td class="mono-cell">produçêo</td></tr>
+<tr><td>Orquestraçêo de cluster</td><td><b>NVIDIA Dynamo</b></td><td class="mono-cell">orquestraçêo</td></tr>
 </tbody>
 </table>
 </div>
@@ -1098,7 +1098,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 <div class="ch-head reveal"><span class="ch-num">02</span><h2>What an engine actually does</h2></div>
 <div class="wt-body reveal">
 <p class="drop">At minimum, an engine loads weights, tokenizes input, runs the forward pass, samples tokens, maintains the KV cache, and streams results. Serious engines add batching, scheduling, prefix caching, quantization, parallel execution, API serving, metrics, and distributed execution. The recurring theme across every advance is the same: inference performance is memory movement plus scheduling.</p>
-<p>The landmark techniques all attack that theme. <strong>PagedAttention</strong> tackled KV-cache fragmentation by partitioning it into blocks, raising utilization and enabling larger batches. <strong>FlashAttention</strong> used IO-aware tiling to cut high-bandwidth-memory traffic. <strong>Decodificação especulativa</strong> drafts cheap tokens and verifies them in parallel. None of these make the GPU compute faster. They move less memory and schedule it better.</p>
+<p>The landmark techniques all attack that theme. <strong>PagedAttention</strong> tackled KV-cache fragmentation by partitioning it into blocks, raising utilization and enabling larger batches. <strong>FlashAttention</strong> used IO-aware tiling to cut high-bandwidth-memory traffic. <strong>Decodificaçêo especulativa</strong> drafts cheap tokens and verifies them in parallel. None of these make the GPU compute faster. They move less memory and schedule it better.</p>
 </div>
 </section>
 <section class="chapter" id="e3">
@@ -1121,7 +1121,7 @@ vllm serve /models/target <span class="k">\</span><br/>
 <div class="card"><h3><span class="fam-chip fam-portable">portátil</span> Local runtimes</h3><p>llama.cpp, MLC LLM, ONNX Runtime GenAI, OpenVINO. They care about one thing: make it run here, on whatever hardware you have.</p></div>
 <div class="card"><h3><span class="fam-chip fam-apple">Apple</span> Unified-memory</h3><p>MLX and MLX-LM. Built to use Apple's big shared memory pool and its stack well, on Mac first.</p></div>
 <div class="card"><h3><span class="fam-chip fam-cuda">CUDA doméstico</span> Quant engines</h3><p>ExLlamaV2 and ExLlamaV3. Make a 3090 / 4090 / 5090 box scream with low-bit weights.</p></div>
-<div class="card"><h3><span class="fam-chip fam-prod">produção</span> Serving engines</h3><p>vLLM, SGLang, TensorRT-LLM, TGI, LMDeploy. Concurrent users, KV cache, batching, parallelism, observability, cost per token.</p></div>
+<div class="card"><h3><span class="fam-chip fam-prod">produçêo</span> Serving engines</h3><p>vLLM, SGLang, TensorRT-LLM, TGI, LMDeploy. Concurrent users, KV cache, batching, parallelism, observability, cost per token.</p></div>
 </div>
 <div class="wt-body reveal"><p>Above all of these sits an <strong>orchestration layer</strong> like NVIDIA Dynamo, which coordinates fleets, disaggregated prefill and decode, routing, and autoscaling across multiple engines.</p></div>
 </section>
@@ -1132,10 +1132,10 @@ vllm serve /models/target <span class="k">\</span><br/>
 <div class="eng"><div class="eh"><span class="fam-chip fam-apple">Apple</span><h3>MLX / MLX-LM</h3></div><p>Apple's array framework and its LLM package. The key fact is unified memory: CPU and GPU share one pool, so the question shifts from "does it fit in VRAM" to "does it fit in memory, and can the memory feed the GPU fast enough." Large quantized models fit where a 24GB card would fail. It is also slower than HBM.</p><div class="verdict"><b>Verdict</b>Use for Mac-first ML and LLM work. For high-concurrency public serving, start with a real serving stack; the MLX-LM server itself warns it is not for production.</div></div>
 <div class="eng"><div class="eh"><span class="fam-chip fam-cuda">CUDA doméstico</span><h3>ExLlamaV2</h3></div><p>The enthusiast's local CUDA engine. Paged attention, dynamic batching, prompt caching, KV-cache deduplication, streaming, and speculative decoding. The word to remember is local: it makes EXL2 quantized models fast on consumer cards.</p><div class="verdict"><b>Verdict</b>The pick for a single 3090 / 4090 / 5090 box running a local coding assistant or chat.</div></div>
 <div class="eng"><div class="eh"><span class="fam-chip fam-cuda">CUDA doméstico</span><h3>ExLlamaV3</h3></div><p>Extends the philosophy to multi-GPU and local MoE. Adds the EXL3 format based on QTIP, flexible tensor and expert parallelism for consumer hardware, an OpenAI-compatible server via TabbyAPI, and multimodal support.</p><div class="verdict"><b>Verdict</b>The frontier for 2 to 4+ consumer NVIDIA GPUs or local MoE. Expect rougher edges for better capability; some models do not support its parallelism.</div></div>
-<div class="eng"><div class="eh"><span class="fam-chip fam-prod">produção</span><h3>vLLM</h3></div><p>The default open-source production server, and the first engine most teams should evaluate. PagedAttention, continuous batching, chunked prefill, prefix caching, wide quantization (FP8, MXFP4, NVFP4, INT8/4, GPTQ, AWQ, GGUF), speculative decoding, and disaggregated prefill/decode. Tensor, pipeline, data, expert, and context parallelism, OpenAI and Anthropic APIs, multi-LoRA, across NVIDIA, AMD, and more.</p><div class="verdict"><b>Verdict</b>If someone says "we need to serve open models in production," this is the default starting point. It does not remove the need for systems thinking; you still tune batching, parallelism layout, and routing.</div></div>
-<div class="eng"><div class="eh"><span class="fam-chip fam-prod">produção</span><h3>SGLang</h3></div><p>vLLM's systems-brained cousin, for when the workload is ugly: structured outputs, long context, MoE, routing. RadixAttention prefix caching, and the differentiator, prefill-decode disaggregation that splits compute-heavy prefill from memory-heavy decode into specialized instances so long prefills do not spike decode latency.</p><div class="verdict"><b>Verdict</b>For teams whose bottleneck is no longer "can we run it" but "can we run it under hostile traffic without torching latency, memory, and cost."</div></div>
-<div class="eng"><div class="eh"><span class="fam-chip fam-prod">produção</span><h3>TensorRT-LLM</h3></div><p>The NVIDIA-max-performance stack. Builds optimized TensorRT engines with custom attention, GEMM, and MoE kernels, prefill-decode disaggregation, wide expert parallelism, and speculative decoding. B200 loads FP4 with optimized kernels; H100 and later run FP8 that can double performance and halve memory versus 16-bit.</p><div class="verdict"><b>Verdict</b>If you are committed to NVIDIA and care about absolute performance, it belongs in the bake-off. You trade portability for performance: awkward on AMD, Apple, or fast-changing experimental models.</div></div>
-<div class="eng"><div class="eh"><span class="fam-chip fam-orch">orquestração</span><h3>NVIDIA Dynamo</h3></div><p>A distributed orchestration layer above engines like vLLM, SGLang, and TensorRT-LLM. Disaggregation, intelligent KV-aware routing, multi-tier KV caching, and autoscaling.</p><div class="verdict"><b>Verdict</b>Reach for it when single-engine serving is no longer enough and you are coordinating a fleet.</div></div>
+<div class="eng"><div class="eh"><span class="fam-chip fam-prod">produçêo</span><h3>vLLM</h3></div><p>The default open-source production server, and the first engine most teams should evaluate. PagedAttention, continuous batching, chunked prefill, prefix caching, wide quantization (FP8, MXFP4, NVFP4, INT8/4, GPTQ, AWQ, GGUF), speculative decoding, and disaggregated prefill/decode. Tensor, pipeline, data, expert, and context parallelism, OpenAI and Anthropic APIs, multi-LoRA, across NVIDIA, AMD, and more.</p><div class="verdict"><b>Verdict</b>If someone says "we need to serve open models in production," this is the default starting point. It does not remove the need for systems thinking; you still tune batching, parallelism layout, and routing.</div></div>
+<div class="eng"><div class="eh"><span class="fam-chip fam-prod">produçêo</span><h3>SGLang</h3></div><p>vLLM's systems-brained cousin, for when the workload is ugly: structured outputs, long context, MoE, routing. RadixAttention prefix caching, and the differentiator, prefill-decode disaggregation that splits compute-heavy prefill from memory-heavy decode into specialized instances so long prefills do not spike decode latency.</p><div class="verdict"><b>Verdict</b>For teams whose bottleneck is no longer "can we run it" but "can we run it under hostile traffic without torching latency, memory, and cost."</div></div>
+<div class="eng"><div class="eh"><span class="fam-chip fam-prod">produçêo</span><h3>TensorRT-LLM</h3></div><p>The NVIDIA-max-performance stack. Builds optimized TensorRT engines with custom attention, GEMM, and MoE kernels, prefill-decode disaggregation, wide expert parallelism, and speculative decoding. B200 loads FP4 with optimized kernels; H100 and later run FP8 that can double performance and halve memory versus 16-bit.</p><div class="verdict"><b>Verdict</b>If you are committed to NVIDIA and care about absolute performance, it belongs in the bake-off. You trade portability for performance: awkward on AMD, Apple, or fast-changing experimental models.</div></div>
+<div class="eng"><div class="eh"><span class="fam-chip fam-orch">orquestraçêo</span><h3>NVIDIA Dynamo</h3></div><p>A distributed orchestration layer above engines like vLLM, SGLang, and TensorRT-LLM. Disaggregation, intelligent KV-aware routing, multi-tier KV caching, and autoscaling.</p><div class="verdict"><b>Verdict</b>Reach for it when single-engine serving is no longer enough and you are coordinating a fleet.</div></div>
 </div>
 <div class="wt-body reveal"><p style="margin-top:24px"><strong>The rest of the field.</strong> TGI is Hugging Face's production server, good when HF integration and simplicity matter. MLC LLM is the compiler-first universal engine for shipping to browser, mobile, and native apps. ONNX Runtime GenAI powers Foundry Local and Windows ML across CPU, CUDA, DirectML, WebGPU, and more, best for app deployment. OpenVINO GenAI is the Intel story for Xeon, Arc, and NPUs. LMDeploy is a CUDA toolkit with TurboMind, an alternative to vLLM and SGLang.</p></div>
 <div class="warn reveal"><b>One hard exclusion.</b> Do not use Ollama for anything serious. It is pleasant, but for real work reach for llama.cpp (control and portability) or a proper serving stack (concurrency, security, observability). Convenience wrappers hide exactly the batching, caching, and quant levers you need.</div>
